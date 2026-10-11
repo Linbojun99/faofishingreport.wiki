@@ -43,6 +43,8 @@ cmsy_area("Atlantic, Eastern Central", top = 10)
 report <- fao_report(34, lang = "zh")
 ```
 
+> 想要一个完整、每张图都有讲解的示例？请看[🎓 教程：西北太平洋（FAO 61区）从零到报告](https://linbojun99.github.io/faofishingreport/articles/zh/tutorial-61.html)（[English](https://linbojun99.github.io/faofishingreport/articles/tutorial-61.html)）。
+
 ## 结果保存在哪里 · Where the results go
 
 - 图表 Charts：`figures/png/`（可选可编辑的PowerPoint：`figures/pptx/`）
