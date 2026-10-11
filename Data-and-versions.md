@@ -23,9 +23,9 @@ All analyses use the newest release available; `data_version` chooses another. E
 ## FishBase与SeaLifeBase · FishBase and SeaLifeBase
 
 - 包内自带一个物种特征表（FishBase和SeaLifeBase 26.06），离线时也能使用。A trait table from FishBase and SeaLifeBase 26.06 is bundled for offline use.
-- `check_fishbase_update()`、`download_fishbase_data()`下载数据表的快照（rfishbase使用的parquet文件），默认只下载本包所需的表（约30 MB）。
+- `check_fishbase_update()`、`download_fishbase_data()`下载数据表的快照（parquet文件），默认只下载本包所需的表（约30 MB）。这些快照由rOpenSci的**rfishbase**项目发布：源代码 <https://github.com/ropensci/rfishbase>，数据文件 <https://data.source.coop/cboettig/fishbase/>，引用Boettiger, Lang & Wainwright (2012), *Journal of Fish Biology* 81(6): 2030–2039, [doi:10.1111/j.1095-8649.2012.03464.x](https://doi.org/10.1111/j.1095-8649.2012.03464.x)。The snapshots are published by the rfishbase project of rOpenSci.
 - `fishbase_match()`按公开的规则逐条匹配FAO物种条目，每一行都给出规则来源和链接；`fishbase_sources()`列出来源、许可协议和匹配规则。
-- 许可：FishBase和SeaLifeBase为CC BY-NC 4.0。
+- 许可：FishBase和SeaLifeBase为CC BY-NC 4.0（FishBase.org team），引用Froese & Pauly (Eds.)和Palomares & Pauly (Eds.)。
 
 详见[FishBase文章](https://linbojun99.github.io/faofishingreport/articles/zh/fishbase.html)（[English](https://linbojun99.github.io/faofishingreport/articles/fishbase.html)）。
 
@@ -43,4 +43,5 @@ All analyses use the newest release available; `data_version` chooses another. E
 fao_data_info()$citation         # 所用FAO数据的引用
 citation("faofishingreport")     # 本包的引用
 cmsy_sources()                   # CMSY++各组成部分的版本、链接和引用
+fishbase_sources()               # FishBase、SeaLifeBase、rfishbase快照和WoRMS的来源、许可和匹配规则
 ```
