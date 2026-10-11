@@ -4,6 +4,12 @@
 
 详细说明 Full guide：[CMSY++资源评估](https://linbojun99.github.io/faofishingreport/articles/zh/cmsy.html)（[English](https://linbojun99.github.io/faofishingreport/articles/cmsy.html)）
 
+## ⚠️ 免责说明与来源 · Disclaimer and source
+
+CMSY++由Rainer Froese等人开发（Froese et al. 2021, 2023）。**本包与CMSY++的作者无关联，也未得到其认可。**本包内置的是作者发布的2021年3月版原始文件（GEOMAR OceanRep，记录[52147](https://oceanrep.geomar.de/id/eprint/52147/)，CC BY 4.0），同样的代码也发布在GitHub：<https://github.com/SISTA16/cmsyPlusPlus>。`cmsy_run()`运行的是它的副本，修改都列在每个运行文件夹的`code_changes.csv`中（操作系统设置、不自动安装R包），不改变方法本身。方法上的问题请咨询CMSY++的作者；本包运行时的问题请提交到[faofishingreport的Issues](https://github.com/Linbojun99/faofishingreport/issues)。FAO数据只有渔获量，评估结果仅供参考，需由使用者自行核对和解释。
+
+CMSY++ was developed by Rainer Froese and colleagues. **faofishingreport is not affiliated with or endorsed by the authors of CMSY++.** The package bundles their unmodified March 2021 release (GEOMAR OceanRep 52147, CC BY 4.0), also on GitHub at <https://github.com/SISTA16/cmsyPlusPlus>; `cmsy_run()` runs a copy with the changes listed in `code_changes.csv`, which leave the method unchanged. Results from FAO catch data are indicative; users are responsible for checking and interpreting them.
+
 ## 1. 准备 · Set up
 
 ```r
