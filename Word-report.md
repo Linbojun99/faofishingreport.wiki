@@ -1,10 +1,10 @@
-# Word评估报告 · Word report
+# 评估报告 · Report (Word, LaTeX, PDF)
 
 `fao_report()`对一个FAO主要渔区运行本包的分析，并写成中文或英文的Word报告：封面、标题、摘要、数据来源与分析方法、结果与结论（含图表）、参考文献和附录表格。文字由模板根据结果生成，是需要人工核对和补充的初稿，灰色字为待补充的内容。
 
 `fao_report()` runs the analyses for one FAO major fishing area and writes a Word report in Chinese or English. The text is a first draft written from templates; grey notes mark what to complete by hand.
 
-详细说明 Full guide：[一键生成Word评估报告](https://linbojun99.github.io/faofishingreport/articles/zh/report.html)（[English](https://linbojun99.github.io/faofishingreport/articles/report.html)）· 参数 Arguments：[`fao_report()`中文说明](https://linbojun99.github.io/faofishingreport/articles/zh/reference/fao_report.html)
+详细说明 Full guide：[一键生成评估报告](https://linbojun99.github.io/faofishingreport/articles/zh/report.html)（[English](https://linbojun99.github.io/faofishingreport/articles/report.html)）· 参数 Arguments：[`fao_report()`中文说明](https://linbojun99.github.io/faofishingreport/articles/zh/reference/fao_report.html)
 
 ```r
 report <- fao_report(34, lang = "zh")                          # 默认章节
@@ -12,6 +12,19 @@ report <- fao_report(34, lang = "en", citation = "apa")        # 英文报告，
 report <- fao_report(34, lang = "zh", cmsy = TRUE, shocks = TRUE, mtc = TRUE)
 View(report$main_species)                                      # 报告中的表格以数据框返回
 ```
+
+## 输出格式 · Formats
+
+`format`可选`"docx"`（默认）、`"latex"`和`"pdf"`中的一个或多个；分析只运行一次，各格式内容相同。`format` is one or more of `"docx"`, `"latex"` and `"pdf"`.
+
+```r
+report <- fao_report(34, lang = "zh", format = c("docx", "latex", "pdf"))
+report$file   # docx、latex、pdf的路径
+```
+
+- LaTeX：`reports/FAO34_report_zh.tex`，图片在`reports/FAO34_report_zh_figures/`；中文用`ctexart`，英文用`article`，用XeLaTeX编译。
+- PDF：通过tinytex（`install.packages("tinytex")`）编译，第一次会自动安装缺少的LaTeX宏包；没有tinytex时使用系统的`xelatex`。
+- 字体取自本机：Windows为仿宋、黑体、楷体；macOS为STFangsong、Heiti SC、Kaiti SC；Linux为TeX Live的Fandol字体。
 
 ## 章节开关 · Sections
 

@@ -32,6 +32,10 @@
 
 报告文字模板在`inst/extdata/report_text.csv`，参考文献在`inst/extdata/report_references.csv`；修改后重新安装本包。生成的报告是初稿，灰色字为需要补充的内容。
 
+### PDF报告编译失败 · The PDF report does not compile
+
+PDF由XeLaTeX编译。安装tinytex（`install.packages("tinytex")`，没有LaTeX时再运行`tinytex::install_tinytex()`）后，缺少的宏包会自动安装。如果提示"Local TeX Live (2024) is older than remote repository"，可用`tinytex::reinstall_tinytex()`更新TeX Live，或从对应年份的存档安装宏包：`tlmgr --repository https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2024/tlnet-final install ctex`。也可以只输出`format = "latex"`，再自行编译`.tex`文件。PDFs are compiled with XeLaTeX; with tinytex, missing LaTeX packages are installed automatically.
+
 ### 问题反馈 · Report a problem
 
 请在[GitHub Issues](https://github.com/Linbojun99/faofishingreport/issues)中提交，附上`sessionInfo()`、`fao_data_info()`和出错的代码。

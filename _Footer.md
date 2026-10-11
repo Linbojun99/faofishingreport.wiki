@@ -1,1 +1,1 @@
-faofishingreport · [网站 Website](https://linbojun99.github.io/faofishingreport/) · [GitHub](https://github.com/Linbojun99/faofishingreport) · [问题反馈 Issues](https://github.com/Linbojun99/faofishingreport/issues) · GPL-3
+faofishingreport · [网站 Website](https://linbojun99.github.io/faofishingreport/) · [GitHub](https://github.com/Linbojun99/faofishingreport) · [问题反馈 Issues](https://github.com/Linbojun99/faofishingreport/issues) · GPL-3 · 本包与FAO无关联，数据来源为FAO。This package is not affiliated with FAO; the data come from FAO.

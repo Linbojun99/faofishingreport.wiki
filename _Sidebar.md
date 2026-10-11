@@ -1,11 +1,12 @@
-**faofishingreport 0.3.0**
+**faofishingreport 0.4.0**
 
 - [[首页 Home|Home]]
 - [[安装与配置 Installation|Installation]]
 - [[快速入门 Quick start|Quick-start]]
 - [[函数一览 Function index|Function-index]]
 - [[数据与版本 Data and versions|Data-and-versions]]
-- [[Word评估报告 Word report|Word-report]]
+- [[评估报告 Report|Word-report]]
+- [[扩展 Extensions|Extensions]]
 - [[CMSY++资源评估|CMSY]]
 - [[常见问题 FAQ|FAQ]]
 - [[开发说明 Development|Development]]

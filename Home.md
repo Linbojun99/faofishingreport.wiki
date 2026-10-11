@@ -6,7 +6,7 @@
 
 **faofishingreport** turns the FAO Global Capture Production statistics into charts, maps and tables for reports, by fishing area, country and species, in Chinese, English or both, and writes a Word assessment report in one call.
 
-当前版本 Current version：**0.3.0**（[更新日志 Changelog](https://linbojun99.github.io/faofishingreport/news/index.html)）
+当前版本 Current version：**0.4.0**（[更新日志 Changelog](https://linbojun99.github.io/faofishingreport/news/index.html)）
 
 ## 📚 文档 · Documentation
 
@@ -23,9 +23,10 @@
 
 - [[安装与配置 · Installation|Installation]]：安装、依赖包、JAGS、字体和数据文件夹
 - [[快速入门 · Quick start|Quick-start]]：从数据到图表、分析和报告的完整流程
-- [[函数一览 · Function index|Function-index]]：全部55个函数，链接到中英文说明
+- [[函数一览 · Function index|Function-index]]：全部62个函数，链接到中英文说明
 - [[数据与版本 · Data and versions|Data-and-versions]]：FAO数据、FishBase和海表温度的版本、更新与引用
-- [[Word评估报告 · Word report|Word-report]]：`fao_report()`的章节开关和带前缀的设置
+- [[评估报告 · Report (Word, LaTeX, PDF)|Word-report]]：`fao_report()`的输出格式、章节开关和带前缀的设置
+- [[扩展：FAO其他数据集 · Extensions|Extensions]]：分区渔获、贸易与就业（不纳入报告）
 - [[CMSY++资源评估 · CMSY++|CMSY]]：JAGS安装、一键评估和结果
 - [[常见问题 · FAQ|FAQ]]：中文显示、PowerPoint、离线使用等问题
 - [[开发说明 · Development|Development]]：代码结构、文档生成、测试和发布流程
@@ -39,7 +40,14 @@
 - 🔬 **文献方法**：渔获骤变、渔业崩溃、同步性与组合效应、中上层/底层比、远洋捕捞概况。Methods from the literature.
 - 🌡️ **FishBase与温度**：物种特征匹配、各渔区海表温度、渔获平均温度（MTC）。FishBase traits, SST and MTC.
 - 📉 **CMSY++资源评估**：主要物种的仅基于渔获量的资源评估。Catch-only stock assessment.
-- 📝 **Word评估报告**：中文或英文，每项分析都可以开关。Word report in Chinese or English.
+- 📝 **评估报告**：中文或英文，输出Word、LaTeX或PDF，每项分析都可以开关。Report in Chinese or English, as Word, LaTeX or PDF.
+- 🧩 **扩展**：区域渔业组织的分区渔获、水产品贸易和渔业就业（不纳入报告）。Extensions: catch by division, trade and employment.
+
+## 📊 数据来源 · Data sources
+
+[FAO](https://www.fao.org/home/zh) · [FAOSTAT](https://www.fao.org/faostat/zh/#data) · [全球捕捞产量 Global Capture Production](https://www.fao.org/fishery/collection/capture/en) · [FAO渔业数据文件 data files](https://www.fao.org/fishery/static/Data/)
+
+> 本包与FAO无关联，数据来源为FAO。This package is not affiliated with FAO; the data come from FAO.
 
 ## 📖 引用 · Citation
 

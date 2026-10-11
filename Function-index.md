@@ -1,8 +1,8 @@
 # 函数一览 · Function index
 
-全部55个函数，按网站“函数参考”的分组排列。每个函数都有中文说明页（每一部分附英文原文对照）和英文帮助页；在R中可以用`?函数名`查看英文帮助。
+全部62个函数，按网站“函数参考”的分组排列。每个函数都有中文说明页（每一部分附英文原文对照）和英文帮助页；在R中可以用`?函数名`查看英文帮助。
 
-All 55 functions, grouped as on the website. Each function has a Chinese page (with the English original of each part) and the English help page (`?name` in R).
+All 62 functions, grouped as on the website. Each function has a Chinese page (with the English original of each part) and the English help page (`?name` in R).
 
 ## 💾 FAO数据 · FAO data
 
@@ -111,6 +111,20 @@ A Word report of a fishing area, in Chinese or English, written from the results
 | 函数 Function | 中文说明 | English |
 |---|---|---|
 | `fao_report()` | [FAO渔区评估报告](https://linbojun99.github.io/faofishingreport/articles/zh/reference/fao_report.html) | [Assessment Report of an FAO Fishing Area](https://linbojun99.github.io/faofishingreport/reference/fao_report.html) |
+
+## 🧩 Extensions: other FAO datasets · Extensions: other FAO datasets
+
+>
+
+| 函数 Function | 中文说明 | English |
+|---|---|---|
+| `load_fao_divisions()` | [按分区的渔获量：区域渔业组织的FAO数据](https://linbojun99.github.io/faofishingreport/articles/zh/reference/load_fao_divisions.html) | [Catch by Division: FAO Data of the Regional Fishery Bodies](https://linbojun99.github.io/faofishingreport/reference/load_fao_divisions.html) |
+| `load_fao_trade()` | [水产品贸易：FAO数据](https://linbojun99.github.io/faofishingreport/articles/zh/reference/load_fao_trade.html) | [Trade of Aquatic Products: FAO Data](https://linbojun99.github.io/faofishingreport/reference/load_fao_trade.html) |
+| `catch_trade()` | [以捕捞为主的物种类群的渔获量与贸易](https://linbojun99.github.io/faofishingreport/articles/zh/reference/catch_trade.html) | [Catch and Trade of the Species Groups Mostly Caught](https://linbojun99.github.io/faofishingreport/reference/catch_trade.html) |
+| `fao_capture_groups()` | [以捕捞为主（而非养殖）的物种类群](https://linbojun99.github.io/faofishingreport/articles/zh/reference/fao_capture_groups.html) | [Species Groups Mostly Caught, Not Farmed](https://linbojun99.github.io/faofishingreport/reference/fao_capture_groups.html) |
+| `load_fao_employment()` | [渔业与水产养殖就业：FAO数据](https://linbojun99.github.io/faofishingreport/articles/zh/reference/load_fao_employment.html) | [Employment in Fisheries and Aquaculture: FAO Data](https://linbojun99.github.io/faofishingreport/reference/load_fao_employment.html) |
+| `employment_summary()` | [渔业与水产养殖逐年就业情况](https://linbojun99.github.io/faofishingreport/articles/zh/reference/employment_summary.html) | [Employment in Fisheries and Aquaculture by Year](https://linbojun99.github.io/faofishingreport/reference/employment_summary.html) |
+| `catch_per_fisher()` | [人均渔获](https://linbojun99.github.io/faofishingreport/articles/zh/reference/catch_per_fisher.html) | [Catch per Fisher](https://linbojun99.github.io/faofishingreport/reference/catch_per_fisher.html) |
 
 ## 🎨 设置与语言 · Settings and language
 
