@@ -13,7 +13,7 @@
 | | 中文 | English |
 |---|---|---|
 | 网站首页 Website | [中文首页](https://linbojun99.github.io/faofishingreport/articles/zh/index.html) | [Home](https://linbojun99.github.io/faofishingreport/) |
-| 🎓 教程 Tutorial（FAO 61区） | [从零到报告](https://linbojun99.github.io/faofishingreport/articles/zh/tutorial-61.html) | [From zero to a report](https://linbojun99.github.io/faofishingreport/articles/tutorial-61.html) |
+| 🎓 教程 Tutorial（FAO 67区） | [从零到报告](https://linbojun99.github.io/faofishingreport/articles/zh/tutorial-67.html) | [From zero to a report](https://linbojun99.github.io/faofishingreport/articles/tutorial-67.html) |
 | 快速入门 Get started | [快速入门](https://linbojun99.github.io/faofishingreport/articles/zh/get-started.html) | [Get started](https://linbojun99.github.io/faofishingreport/articles/get-started.html) |
 | 函数参考 Reference | [中文函数参考](https://linbojun99.github.io/faofishingreport/articles/zh/reference/index.html) | [Reference](https://linbojun99.github.io/faofishingreport/reference/index.html) |
 | 全部文章 Articles | [中文文档](https://linbojun99.github.io/faofishingreport/articles/index.html) | [Guides](https://linbojun99.github.io/faofishingreport/articles/index.html) |
@@ -23,7 +23,7 @@
 ## 🧭 本Wiki · In this wiki
 
 - [[安装与配置 · Installation|Installation]]：安装、依赖包、JAGS、字体和数据文件夹
-- [[教程：FAO 61区从零到报告 · Tutorial|Tutorial-61]]：一个完整示例，讲解每张图怎么看
+- [[教程：FAO 67区从零到报告 · Tutorial|Tutorial-67]]：一个完整示例（东北太平洋），讲解每张图怎么看
 - [[快速入门 · Quick start|Quick-start]]：从数据到图表、分析和报告的完整流程
 - [[函数一览 · Function index|Function-index]]：全部62个函数，链接到中英文说明
 - [[数据与版本 · Data and versions|Data-and-versions]]：FAO数据、FishBase和海表温度的版本、更新与引用

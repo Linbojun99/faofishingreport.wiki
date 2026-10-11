@@ -1,8 +1,8 @@
-**faofishingreport 0.5.0**
+**faofishingreport 0.6.0**
 
 - [[首页 Home|Home]]
 - [[安装与配置 Installation|Installation]]
-- [[教程 Tutorial（FAO 61区）|Tutorial-61]]
+- [[教程 Tutorial（FAO 67区）|Tutorial-67]]
 - [[快速入门 Quick start|Quick-start]]
 - [[函数一览 Function index|Function-index]]
 - [[数据与版本 Data and versions|Data-and-versions]]

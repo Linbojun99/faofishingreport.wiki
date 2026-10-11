@@ -38,7 +38,23 @@ JAGS是独立程序：Windows和macOS上会打开安装程序，按步骤完成�
 
 JAGS is a separate program: on Windows and macOS the installer opens; restart R afterwards and run `cmsy_setup()` again. On Linux the install command is shown. See [[CMSY]] for the versions.
 
-## 4. 数据文件夹 · Data folder
+## 4. PDF报告所需的TinyTeX · TinyTeX for PDF reports
+
+只有输出PDF报告（`fao_report(format = "pdf")`）才需要LaTeX；Word报告和LaTeX源文件（`format = "latex"`）不需要。最简单的是[TinyTeX](https://yihui.org/tinytex/)，在R中安装，不需要管理员权限。运行一次：
+
+LaTeX is needed only for PDF reports. The simplest is [TinyTeX](https://yihui.org/tinytex/), installed from R without administrator rights. Run once:
+
+```r
+install.packages("tinytex")
+tinytex::install_tinytex()   # 几分钟；装完后重启R · a few minutes; restart R afterwards
+tinytex::is_tinytex()        # TRUE表示安装成功 · TRUE when installed
+```
+
+第一次生成PDF时，TinyTeX会自动下载报告用到的宏包（中文报告需要`ctex`等）。很早以前安装的TinyTeX如果提示“TeX Live is older than remote”，运行`tinytex::reinstall_tinytex()`更新。详见网站的[安装TinyTeX](https://linbojun99.github.io/faofishingreport/articles/zh/report.html#tinytex)（[English](https://linbojun99.github.io/faofishingreport/articles/report.html#tinytex)）。
+
+The first PDF downloads the LaTeX packages the report uses. If an old TinyTeX says "TeX Live is older than remote", update it with `tinytex::reinstall_tinytex()`.
+
+## 5. 数据文件夹 · Data folder
 
 下载的FAO数据、FishBase数据表和海表温度数据保存在`fao_data_dir()`返回的文件夹中，按以下顺序确定：
 
@@ -54,7 +70,7 @@ Downloaded FAO data, FishBase tables and SST data are kept in `fao_data_dir()`: 
 FAOFISHINGREPORT_DATA_DIR=/path/to/shared/folder
 ```
 
-## 5. 输出文件 · Output files
+## 6. 输出文件 · Output files
 
 图表和表格保存在当前工作目录（`getwd()`）下：Charts and tables are saved in the working directory:
 

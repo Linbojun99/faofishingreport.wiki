@@ -23,7 +23,7 @@ report$file   # docx、latex、pdf的路径
 ```
 
 - LaTeX：`reports/FAO34_report_zh.tex`，图片在`reports/FAO34_report_zh_figures/`；中文用`ctexart`，英文用`article`，用XeLaTeX编译。
-- PDF：通过tinytex（`install.packages("tinytex")`）编译，第一次会自动安装缺少的LaTeX宏包；没有tinytex时使用系统的`xelatex`。
+- PDF：用XeLaTeX编译。先安装一次TinyTeX：`install.packages("tinytex")`，然后`tinytex::install_tinytex()`（见[[安装与配置|Installation]]）；第一次会自动安装缺少的LaTeX宏包；旧版TinyTeX用`tinytex::reinstall_tinytex()`更新；没有tinytex时使用系统的`xelatex`。PDF needs XeLaTeX: install TinyTeX once with `tinytex::install_tinytex()`.
 - 字体取自本机：Windows为仿宋、黑体、楷体；macOS为STFangsong、Heiti SC、Kaiti SC；Linux为TeX Live的Fandol字体。
 
 ## 章节开关 · Sections

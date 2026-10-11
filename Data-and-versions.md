@@ -27,6 +27,8 @@ All analyses use the newest release available; `data_version` chooses another. E
 - `fishbase_match()`按公开的规则逐条匹配FAO物种条目，每一行都给出规则来源和链接；`fishbase_sources()`列出来源、许可协议和匹配规则。
 - 许可：FishBase和SeaLifeBase为CC BY-NC 4.0（FishBase.org team），引用Froese & Pauly (Eds.)和Palomares & Pauly (Eds.)。
 
+- 中文名（0.6.0起）：FAO名录中没有中文名、且只对应一个物种的条目，使用FishBase和SeaLifeBase中给中国的简体中文俗名（1144个条目，FAO名称始终优先），名称表为`inst/extdata/species_names_zh_fishbase.csv`，由`data-raw/build_species_names_zh.R`生成，数据来自[rfishbase](https://github.com/ropensci/rfishbase)读取的FishBase数据表。Species items without an FAO Chinese name take the Chinese common name of FishBase or SeaLifeBase (simplified characters, names given for China).
+
 详见[FishBase文章](https://linbojun99.github.io/faofishingreport/articles/zh/fishbase.html)（[English](https://linbojun99.github.io/faofishingreport/articles/fishbase.html)）。
 
 ## 海表温度 · Sea surface temperature

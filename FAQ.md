@@ -34,7 +34,7 @@
 
 ### PDF报告编译失败 · The PDF report does not compile
 
-PDF由XeLaTeX编译。安装tinytex（`install.packages("tinytex")`，没有LaTeX时再运行`tinytex::install_tinytex()`）后，缺少的宏包会自动安装。如果提示"Local TeX Live (2024) is older than remote repository"，可用`tinytex::reinstall_tinytex()`更新TeX Live，或从对应年份的存档安装宏包：`tlmgr --repository https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2024/tlnet-final install ctex`。也可以只输出`format = "latex"`，再自行编译`.tex`文件。PDFs are compiled with XeLaTeX; with tinytex, missing LaTeX packages are installed automatically.
+PDF由XeLaTeX编译。先安装一次TinyTeX：`install.packages("tinytex")`，然后`tinytex::install_tinytex()`，重启R后用`tinytex::is_tinytex()`检查（见[[安装与配置|Installation]]）；之后缺少的宏包会自动安装。如果提示"Local TeX Live (2024) is older than remote repository"，可用`tinytex::reinstall_tinytex()`更新TeX Live，或从对应年份的存档安装宏包：`tlmgr --repository https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2024/tlnet-final install ctex`。也可以只输出`format = "latex"`，再自行编译`.tex`文件。PDFs are compiled with XeLaTeX; with tinytex, missing LaTeX packages are installed automatically.
 
 ### 问题反馈 · Report a problem
 
