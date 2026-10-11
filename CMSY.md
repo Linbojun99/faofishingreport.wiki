@@ -1,0 +1,50 @@
+# CMSY++资源评估 · CMSY++
+
+本包内置官方CMSY++代码、神经网络和用户手册（Froese et al. 2021, 2023），用于主要物种的仅基于渔获量的资源评估。The official CMSY++ code, neural network and user guide are bundled.
+
+详细说明 Full guide：[CMSY++资源评估](https://linbojun99.github.io/faofishingreport/articles/zh/cmsy.html)（[English](https://linbojun99.github.io/faofishingreport/articles/cmsy.html)）
+
+## 1. 准备 · Set up
+
+```r
+cmsy_setup()          # 安装R包，下载并打开匹配的JAGS安装程序
+cmsy_system()         # 检查R、JAGS和R包
+cmsy_jags_versions()  # 各R版本对应的JAGS和rjags版本
+```
+
+| 系统 System | R版本 | JAGS安装程序 Installer |
+|---|---|---|
+| Windows | 4.5或4.6 | JAGS-4.3.2.exe |
+| Windows | 4.2至4.4 | JAGS-4.3.1.exe |
+| macOS | 4.3及以后 | JAGS-4.3.2.pkg |
+| macOS | 4.2 | JAGS-4.3.1.pkg |
+| Linux | 任意 any | 包管理器（如`apt-get install jags`） |
+
+以上均与CRAN上的rjags 4配合使用。JAGS 5.0.0（`jags = "latest"`）需要rjags 5-3（从SourceForge安装）。All work with rjags 4 from CRAN.
+
+## 2. 一键评估 · One call
+
+```r
+res <- cmsy_area("Atlantic, Eastern Central", top = 10)   # 渔获量最大的10个物种
+res <- cmsy_area("Atlantic, Eastern Central", species = c("Sardina pilchardus", "沙丁鱼", "PIL"))
+```
+
+结果按渔区保存在`cmsy_areas/<渔区>/`：输入文件、各种群的运行结果、图表（分析图、管理图、Kobe图等）、预测和表格。Results are saved per area in `cmsy_areas/<area>/`.
+
+## 3. 分步运行 · Step by step
+
+| 步骤 Step | 函数 Function |
+|---|---|
+| r先验 Priors | `cmsy_priors()` |
+| 输入文件 Input | `cmsy_input()` |
+| 设置 Settings | `cmsy_defaults()` |
+| 运行 Run | `cmsy_run()` |
+| 图表 Charts | `cmsy_plot()` |
+| 预测 Forecast | `cmsy_forecast()` |
+| 比较 Compare | `cmsy_compare()` |
+| 表格 Tables | `cmsy_tables()` |
+| 来源 Sources | `cmsy_sources()` |
+
+## 4. 在报告中 · In the Word report
+
+`fao_report(34, cmsy = TRUE)`评估前`top_n`个物种（或`cmsy_top`），报告最后一部分为资源评估，附录给出生物学参考点、先验及其来源；结果保存在报告旁的`cmsy/`中，可用`cmsy = readRDS("cmsy/<area>/cmsy_result.rds")`重复使用而不必重新运行。

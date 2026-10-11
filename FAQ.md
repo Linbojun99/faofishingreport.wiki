@@ -1,0 +1,37 @@
+# 常见问题 · FAQ
+
+### 图表中文显示为方框 · Chinese text shows as boxes
+
+本包按系统选择中文字体（Windows：SimSun；macOS：Songti SC；Linux：Noto Serif CJK SC）。字体缺失时，安装字体（Linux：`fonts-noto-cjk`），或用`fao_font("字体名")`指定已安装的中文字体。The font is chosen per system; install it or set another with `fao_font()`.
+
+### 不想保存PowerPoint，或想保存 · PowerPoint charts
+
+图表默认只保存PNG。需要可编辑的PowerPoint时，在函数中加`pptx = TRUE`，或用`fao_settings(pptx = TRUE)`对所有函数生效。macOS上需要安装[XQuartz](https://www.xquartz.org)。Charts are PNG by default; add `pptx = TRUE` or set `fao_settings(pptx = TRUE)`.
+
+### 离线使用 · Offline
+
+包内自带FAO 2026.1.0数据、FishBase和SeaLifeBase 26.06物种特征表和ERSST v5海表温度，离线也能完成分析和报告。已下载的FAO版本、FishBase数据表会直接从本机读取；`fao_settings(online = FALSE)`可强制离线。The bundled data work offline; `fao_settings(online = FALSE)` forces it.
+
+### 数据放在哪里 · Where is the data
+
+`fao_data_dir()`返回数据文件夹。多台电脑共用时，在`~/.Renviron`中设置`FAOFISHINGREPORT_DATA_DIR`。见[[安装与配置|Installation]]。
+
+### 输出数字的格式变了 · Number printing changed
+
+0.3.0之前，`species_country()`、`country_species()`和`country_analysis()`会修改`options(digits)`且不恢复；0.3.0起会在函数结束时恢复。Before 0.3.0 these functions changed `options(digits)` for the session.
+
+### CMSY++运行失败 · CMSY++ fails
+
+先运行`cmsy_system()`检查JAGS和rjags是否匹配（见[[CMSY|CMSY]]）。每个种群的运行日志在其运行文件夹的`log.txt`中。Run `cmsy_system()` first; each stock's log is in `log.txt` of its run folder.
+
+### 渔获平均温度的偏好温度不对 · Wrong preferred temperature
+
+偏好温度来自自动匹配，需要核对：用`fishbase_match()`结果中的链接检查，并在`corrections.csv`中更正（见[FishBase文章](https://linbojun99.github.io/faofishingreport/articles/zh/fishbase.html#corrections)）。Preferred temperatures are automatic matches; check them and correct them in `corrections.csv`.
+
+### 报告中的文字或参考文献要修改 · Change the report text
+
+报告文字模板在`inst/extdata/report_text.csv`，参考文献在`inst/extdata/report_references.csv`；修改后重新安装本包。生成的报告是初稿，灰色字为需要补充的内容。
+
+### 问题反馈 · Report a problem
+
+请在[GitHub Issues](https://github.com/Linbojun99/faofishingreport/issues)中提交，附上`sessionInfo()`、`fao_data_info()`和出错的代码。
