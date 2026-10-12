@@ -6,7 +6,7 @@
 
 **faofishingreport** turns the FAO Global Capture Production statistics into charts, maps and tables for reports, by fishing area, country and species, in Chinese, English or both, and writes a Word assessment report in one call.
 
-当前版本 Current version：**0.7.0**（[更新日志 Changelog](https://linbojun99.github.io/faofishingreport/news/index.html)）
+当前版本 Current version：**0.8.0**（[更新日志 Changelog](https://linbojun99.github.io/faofishingreport/news/index.html)）
 
 ## 📚 文档 · Documentation
 

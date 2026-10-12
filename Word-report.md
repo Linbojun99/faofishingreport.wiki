@@ -7,9 +7,9 @@
 详细说明 Full guide：[一键生成评估报告](https://linbojun99.github.io/faofishingreport/articles/zh/report.html)（[English](https://linbojun99.github.io/faofishingreport/articles/report.html)）· 参数 Arguments：[`fao_report()`中文说明](https://linbojun99.github.io/faofishingreport/articles/zh/reference/fao_report.html)
 
 ```r
-report <- fao_report(34, lang = "zh")                          # 默认章节
-report <- fao_report(34, lang = "en", citation = "apa")        # 英文报告，APA引用
-report <- fao_report(34, lang = "zh", cmsy = TRUE, shocks = TRUE, mtc = TRUE)
+report <- fao_report(27, lang = "zh")                          # 默认章节
+report <- fao_report(27, lang = "en", citation = "apa")        # 英文报告，APA引用
+report <- fao_report(27, lang = "zh", cmsy = TRUE, shocks = TRUE, mtc = TRUE)
 View(report$main_species)                                      # 报告中的表格以数据框返回
 ```
 
@@ -18,11 +18,11 @@ View(report$main_species)                                      # 报告中的表
 `format`可选`"docx"`（默认）、`"latex"`和`"pdf"`中的一个或多个；分析只运行一次，各格式内容相同。`format` is one or more of `"docx"`, `"latex"` and `"pdf"`.
 
 ```r
-report <- fao_report(34, lang = "zh", format = c("docx", "latex", "pdf"))
+report <- fao_report(27, lang = "zh", format = c("docx", "latex", "pdf"))
 report$file   # docx、latex、pdf的路径
 ```
 
-- LaTeX：`reports/FAO34_report_zh.tex`，图片在`reports/FAO34_report_zh_figures/`；中文用`ctexart`，英文用`article`，用XeLaTeX编译。
+- LaTeX：`reports/FAO27_report_zh.tex`，图片在`reports/FAO27_report_zh_figures/`；中文用`ctexart`，英文用`article`，用XeLaTeX编译。
 - PDF：用XeLaTeX编译。先安装一次TinyTeX：`install.packages("tinytex")`，然后`tinytex::install_tinytex()`（见[[安装与配置|Installation]]）；第一次会自动安装缺少的LaTeX宏包；旧版TinyTeX用`tinytex::reinstall_tinytex()`更新；没有tinytex时使用系统的`xelatex`。PDF needs XeLaTeX: install TinyTeX once with `tinytex::install_tinytex()`.
 - 字体取自本机：Windows为仿宋、黑体、楷体；macOS为STFangsong、Heiti SC、Kaiti SC；Linux为TeX Live的Fandol字体。
 
@@ -53,7 +53,7 @@ report$file   # docx、latex、pdf的路径
 各章节函数的参数加上章节名前缀即可在报告中设置，例如：Give the arguments of a section's function with the section name as prefix:
 
 ```r
-fao_report(34,
+fao_report(27,
   species_h_value = 0.2,            # fishing_area_species(h_value = 0.2)
   status_smooth = TRUE,             # stock_status(smooth = TRUE)
   collapse = TRUE, collapse_method = "worm2006",

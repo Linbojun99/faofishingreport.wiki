@@ -22,6 +22,8 @@ Total catch, main species and main countries of an FAO fishing area.
 
 | 函数 Function | 中文说明 | English |
 |---|---|---|
+| `fao_areas()` | [FAO主要渔区](https://linbojun99.github.io/faofishingreport/articles/zh/reference/fao_areas.html) | [FAO Major Fishing Areas](https://linbojun99.github.io/faofishingreport/reference/fao_areas.html) |
+| `fishing_area_map()` | [FAO主要渔区及其分区地图](https://linbojun99.github.io/faofishingreport/articles/zh/reference/fishing_area_map.html) | [Map of an FAO Major Fishing Area and Its Subareas](https://linbojun99.github.io/faofishingreport/reference/fishing_area_map.html) |
 | `fishing_area_data()` | [提取指定渔区的数据并绘图（可选）](https://linbojun99.github.io/faofishingreport/articles/zh/reference/fishing_area_data.html) | [Extract Data for a Specified Fishing Area and Optionally Generate Plots](https://linbojun99.github.io/faofishingreport/reference/fishing_area_data.html) |
 | `fishing_area_species()` | [渔区主要物种分析](https://linbojun99.github.io/faofishingreport/articles/zh/reference/fishing_area_species.html) | [Fishing Area Species Analysis](https://linbojun99.github.io/faofishingreport/reference/fishing_area_species.html) |
 | `fishing_area_country()` | [渔区主要国家分析](https://linbojun99.github.io/faofishingreport/articles/zh/reference/fishing_area_country.html) | [Fishing Area Country Analysis](https://linbojun99.github.io/faofishingreport/reference/fishing_area_country.html) |

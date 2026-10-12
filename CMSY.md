@@ -31,8 +31,8 @@ cmsy_jags_versions()  # 各R版本对应的JAGS和rjags版本
 ## 2. 一键评估 · One call
 
 ```r
-res <- cmsy_area("Atlantic, Eastern Central", top = 10)   # 渔获量最大的10个物种
-res <- cmsy_area("Atlantic, Eastern Central", species = c("Sardina pilchardus", "沙丁鱼", "PIL"))
+res <- cmsy_area("Atlantic, Northeast", top = 10)   # 渔获量最大的10个物种
+res <- cmsy_area("Atlantic, Northeast", species = c("Gadus morhua", "大西洋鳕", "COD"))
 ```
 
 结果按渔区保存在`cmsy_areas/<渔区>/`：输入文件、各种群的运行结果、图表（分析图、管理图、Kobe图等）、预测和表格。Results are saved per area in `cmsy_areas/<area>/`.
@@ -51,11 +51,15 @@ res <- cmsy_area("Atlantic, Eastern Central", species = c("Sardina pilchardus", 
 | 表格 Tables | `cmsy_tables()` |
 | 来源 Sources | `cmsy_sources()` |
 
-## 4. 在报告中 · In the Word report
+## 4. 网站示例 · Examples on the website
 
-`fao_report(34, cmsy = TRUE)`评估前`top_n`个物种（或`cmsy_top`），报告最后一部分为资源评估，附录给出生物学参考点、先验及其来源；结果保存在报告旁的`cmsy/`中，可用`cmsy = readRDS("cmsy/<area>/cmsy_result.rds")`重复使用而不必重新运行。
+[CMSY++文章](https://linbojun99.github.io/faofishingreport/articles/zh/cmsy.html)以东北大西洋（27区）渔获量最大的30个种群为例，并详细展示一个状态良好的种群（北方长额虾）和一个过度捕捞的种群（毛鳞鱼）。The CMSY++ article uses the 30 main stocks of area 27, with a healthy (northern prawn) and an overfished stock (capelin) in detail.
 
-## 5. 运行状态与设置 · Run status and settings
+## 5. 在报告中 · In the Word report
+
+`fao_report(27, cmsy = TRUE)`评估前`top_n`个物种（或`cmsy_top`），报告最后一部分为资源评估，附录给出生物学参考点、先验及其来源；结果保存在报告旁的`cmsy/`中，可用`cmsy = readRDS("cmsy/<area>/cmsy_result.rds")`重复使用而不必重新运行。
+
+## 6. 运行状态与设置 · Run status and settings
 
 - `result$summary$run_status`（0.7.0起）：`"ok"`为运行完成；`"partial"`为主分析已保存结果、但之后的步骤（如回顾性分析）出错或超时；`"failed"`和`"timeout"`没有结果。`exit`列记录运行是怎样结束的，超时的进程会被终止。图表、预测、表格和报告使用`"ok"`和`"partial"`的结果。`run_status` is "ok", "partial" (main analysis saved, a later step failed or timed out), "failed" or "timeout"; `exit` says how the run ended.
 - `sigmaR`和`ni`在CMSY++16.R中有赋值但从未使用（模型的过程误差由先验`itau2 ~ dgamma(4, 0.01)`估计），因此`cmsy_defaults()`标为"not used"，`cmsy_run(settings = )`不能修改。敏感性分析可改用`CV.C`等实际使用的设置。`sigmaR` and `ni` are set but never used by CMSY++16.R, so they cannot be changed.
