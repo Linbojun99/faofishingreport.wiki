@@ -46,6 +46,7 @@ res <- cmsy_area("Atlantic, Northeast", species = c("Gadus morhua", "大西洋�
 | 设置 Settings | `cmsy_defaults()` |
 | 运行 Run | `cmsy_run()` |
 | 图表 Charts | `cmsy_plot()` |
+| MCMC 收敛 Convergence | `cmsy_mcmc()` |
 | 预测 Forecast | `cmsy_forecast()` |
 | 比较 Compare | `cmsy_compare()` |
 | 表格 Tables | `cmsy_tables()` |
@@ -53,7 +54,7 @@ res <- cmsy_area("Atlantic, Northeast", species = c("Gadus morhua", "大西洋�
 
 ## 4. 网站示例 · Examples on the website
 
-[CMSY++文章](https://linbojun99.github.io/faofishingreport/articles/zh/cmsy.html)以东北大西洋（27区）渔获量最大的30个种群为例，并详细展示一个状态良好的种群（北方长额虾）和一个过度捕捞的种群（毛鳞鱼）。The CMSY++ article uses the 30 main stocks of area 27, with a healthy (northern prawn) and an overfished stock (capelin) in detail.
+[CMSY++文章](https://linbojun99.github.io/faofishingreport/articles/zh/cmsy.html)以东北大西洋（27区）渔获量最大的30个种群为例，并详细展示一个状态良好的种群（Northern prawn，*Pandalus borealis*）和一个过度捕捞的种群（毛鳞鱼）。The CMSY++ article uses the 30 main stocks of area 27, with a healthy (northern prawn) and an overfished stock (capelin) in detail.
 
 ## 5. 在报告中 · In the Word report
 
