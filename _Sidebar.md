@@ -1,4 +1,4 @@
-**faofishingreport 0.9.0**
+**faofishingreport 1.0.0**
 
 - [[首页 Home|Home]]
 - [[安装与配置 Installation|Installation]]

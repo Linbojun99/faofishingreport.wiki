@@ -36,6 +36,14 @@
 
 PDF由XeLaTeX编译。先安装一次TinyTeX：`install.packages("tinytex")`，然后`tinytex::install_tinytex()`，重启R后用`tinytex::is_tinytex()`检查（见[[安装与配置|Installation]]）；之后缺少的宏包会自动安装。如果提示"Local TeX Live (2024) is older than remote repository"，可用`tinytex::reinstall_tinytex()`更新TeX Live，或从对应年份的存档安装宏包：`tlmgr --repository https://ftp.math.utah.edu/pub/tex/historic/systems/texlive/2024/tlnet-final install ctex`。也可以只输出`format = "latex"`，再自行编译`.tex`文件。PDFs are compiled with XeLaTeX; with tinytex, missing LaTeX packages are installed automatically.
 
+### rank_range = c(1, 10) 只显示了第1和第10名 · rank_range = c(1, 10) shows two ranks only
+
+1.0.0起`rank_range`列出要显示的名次：前十名写`1:10`，第五和第六名写`c(5, 6)`。0.9.0及以前`c(1, 10)`表示第1到第10名，现在只显示第1和第10名。Since 1.0.0, `rank_range` lists the ranks: `1:10` for the first ten, `c(5, 6)` for the fifth and sixth.
+
+### 运行后控制台显示摘要，或想直接看图 · Summaries in the console, charts on screen
+
+每个分析函数运行完会在控制台显示结果摘要（主要结果表、保存的图表和表格），结果以不可见方式返回，需赋值保存，例如`x <- stock_status(data)`。`fao_settings(show_data = FALSE)`关闭摘要；`plot_show = TRUE`（或`fao_settings(plot_show = TRUE)`）在保存图表的同时在RStudio的Plots窗格显示图。Analyses show a summary when they finish; `fao_settings(show_data = FALSE)` turns it off, and `plot_show = TRUE` also draws each chart in the Plots pane.
+
 ### 问题反馈 · Report a problem
 
 请在[GitHub Issues](https://github.com/Linbojun99/faofishingreport/issues)中提交，附上`sessionInfo()`、`fao_data_info()`和出错的代码。

@@ -7,6 +7,8 @@ A complete first analysis of the Northeast Atlantic (FAO area 27); see [Get star
 ```r
 library(faofishingreport)
 fao_settings(lang = "zh")        # 图表用中文；"en"英文，"both"中英双语
+# 每个函数运行完在控制台显示结果摘要；结果赋值保存。plot_show = TRUE 时同时在 Plots 窗格显示图
+# Each function shows a summary in the console; assign the result to keep it. plot_show = TRUE also draws the charts
 
 # 1. 数据 Data：检查并下载FAO最新版本（FAO发布新版本时才需要）
 check_fao_update()
@@ -19,8 +21,8 @@ fishing_area_map(27)
 
 #    27区的总产量、突变点、占全球海洋捕捞产量的比例、地图
 FAO27 <- fishing_area_data("Atlantic, Northeast")
-fishing_area_species(FAO27$area_data, rank_range = c(1, 10))
-fishing_area_country(FAO27$area_data, rank_range = c(1, 10))
+species <- fishing_area_species(FAO27$area_data, rank_range = 1:10)   # 前十名；c(5, 6)为第五和第六名
+countries <- fishing_area_country(FAO27$area_data, rank_range = 1:10)
 
 # 3. 物种与国家 Species and countries
 species_country(FAO27$area_data, "Atlantic cod")
