@@ -68,4 +68,5 @@ fao_report(27,
 - 中文报告：A4；正文仿宋和Times New Roman，小四，1.5倍行距，首行缩进2字符；三线表；参考文献按GB/T 7714—2015顺序编码制。
 - English reports: Arial by default (or Times New Roman), APA (default) or FAO citations.
 - 学名用斜体。Scientific names in italics.
+- 图表分辨率：`dpi`参数，默认300 dpi，印刷可用`dpi = 600`。Chart resolution: `dpi` (300 by default, e.g. `dpi = 600` for print).
 - 修改文字模板：`inst/extdata/report_text.csv`；参考文献：`inst/extdata/report_references.csv`。
